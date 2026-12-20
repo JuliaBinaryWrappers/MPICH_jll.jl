@@ -1,176 +1,176 @@
 [[MPICH]]
 arch = "aarch64"
-git-tree-sha1 = "d29cef31816584d8016e3946972036b71a17ec5d"
+git-tree-sha1 = "dfbd5cea8a67598d062ba8da18ed97db91355646"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "macos"
 
     [[MPICH.download]]
-    sha256 = "151fc381b6fab7bb5993cd287e4c4353ffa691818127f8c856fdc44711c366a5"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.aarch64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "9dc9d2cd018123f594ab5e72af2c0646b759d96a1cc01058fc0f45d5540ce544"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "aarch64"
-git-tree-sha1 = "2a4e9d22211c7878ee1f3a77fc6112ebc5da7930"
+git-tree-sha1 = "1253f2d6fa215032a975f9c24cb3743ca8e7ffc4"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "14f33fd0b46157f474434a476d15a52937cb51286c0b6b402833a87ba226e8fc"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.aarch64-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "f58f99dc8cd4c0bfea2f3867df736941dc25624ec0218548e4a09486da0d0637"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "aarch64"
-git-tree-sha1 = "33d606937bff73cdbcc292a679ec9023d0191e4e"
+git-tree-sha1 = "c5725ecf79c3a82c065b09bd1fdeff4c7a836b9a"
 libc = "musl"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "bff768b061dd82306970ec83578f55038b8fdc6f3d5bda8f2c2f63ec09bf8223"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.aarch64-linux-musl-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "6611f5d4f7bb9cdd88bb2ba818075795bb9800a2a42de153bcc3617a6bc78c09"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-linux-musl-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "aarch64"
-git-tree-sha1 = "c6c44c14c3855c32d40c683f234d4e494e18f250"
+git-tree-sha1 = "b21dfd5baacb67ace5834714b5f741eb4d2c4c49"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "freebsd"
 
     [[MPICH.download]]
-    sha256 = "ff996dd0c9ce6e871c4ba504f0d223d760152e3f9c1e69abf1689ce472d27eae"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.aarch64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "3fd13e2ff46617abc9fe64c038c32d0e02599a7a1f7f70a32d3d6ed628a5c21b"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "8918c012ffdc83edeba4571d1315eaf4a9ffe4e2"
+git-tree-sha1 = "4688c9a7e61db8e784be89fd642a941a617f2ce8"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "6dd9812dd97433c5cab13bb9a3d88f89193ff34a90677df03ce221302f25e9bd"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.armv6l-linux-gnueabihf-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "fdc30c2b6eb649ad05cb1339018f97a009cf204898d25f6162c376022111c9fb"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv6l-linux-gnueabihf-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "612e511d71cd2f9447c85cb71cd5b1f3fca6128b"
+git-tree-sha1 = "76342951ef0d4b3142f4f28155ea84e1c525f369"
 libc = "musl"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "7a488bfcfecf2552a66822827cbb9a34bdc47a64730d5e7e0f6fc065d37bd53c"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.armv6l-linux-musleabihf-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "130e69bbd41e9993375ca1c7787b66eb8fe56962b2131760e8e771db02ec04c4"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv6l-linux-musleabihf-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "e1c8f5b8ef8844c3471e1ef60052d920465fd3d5"
+git-tree-sha1 = "15cf7fe816e5cad2a90de5d63ef00b74cde8d67c"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "4f9ec06f8eb9c1f02178f52b5e65c47a67d054e85e3e01adb05faa7209c5119e"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.armv7l-linux-gnueabihf-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "f92a7a57de355ca9e4b6a7b66cd9df061e1b387359c2ea94eefa9efcbbb22381"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv7l-linux-gnueabihf-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "9447d548ee3eb72e3f3e049c5c75546da70ff70b"
+git-tree-sha1 = "8eec7828f448a056e644183a740b3b628ad4aa19"
 libc = "musl"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "8a96cf6655a4638e69f35de58376e6cadfc87821a6dd132dd762e8b63221c8ba"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.armv7l-linux-musleabihf-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "244cec3ee37739c48acd78abdbd86a48a85810c885eb7bd3ca992ab9d43865d0"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv7l-linux-musleabihf-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "i686"
-git-tree-sha1 = "6de9b057eea407201a63621150d98696cfd668f9"
+git-tree-sha1 = "600f515ffbcf2a38fab398ec363423f01cbf585c"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "e37752c0514f5d99ee210161c2d546dbeb7604c7b67c3c098adf77ef601dd408"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.i686-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "bdf71ea6876a80b6840588272a87c5f8b1e1e6fb16e7c88137d977feb6f8f5eb"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.i686-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "i686"
-git-tree-sha1 = "f1e94afea8c4045873ba09f36b07cda4a2cf4fae"
+git-tree-sha1 = "24c040bd58b33a03e335fc8bbea245fe2e95ccd8"
 libc = "musl"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "6d1b54d9ad5c0e76650214e5d5a80e22e832465bff971439414f1d9ea31837e0"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.i686-linux-musl-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "98079dd5cb9af31c34c2447a1c589583956c2791b7fe7a4451bbcf5dac9fbf91"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.i686-linux-musl-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "powerpc64le"
-git-tree-sha1 = "16f1aa653862c8e3f7d890a6634675f17611f77f"
+git-tree-sha1 = "8ad941c0ae877801aeef5a0c33886d6cb508217d"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "ab6ae047e4ed597ac176165f8b38d2949f0daa1feb433f4b9699ecbd2b6b95c9"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.powerpc64le-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "ee1f2b6fa241063213698b2a8e1d4fbf1d2f386cb035ff336570d483e9e0fc6e"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.powerpc64le-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "riscv64"
-git-tree-sha1 = "5416e49f55e7cbc850786e2d741c6fd89ef6a238"
+git-tree-sha1 = "c5dc57c79c239153c7c1eaf111bf0bbfb4854d1b"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "70e23b796aa93910aa4f030c13e22ad879d9c16a8496cf6f2c591df424baca88"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.riscv64-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "a6e387331ff2925d7c0eae99c83beb39905221a9b2b0b088fb6d8c0c367c34ee"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.riscv64-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "x86_64"
-git-tree-sha1 = "c7980f89b466ee19a39b9d3eef58e7e922bd63a2"
+git-tree-sha1 = "96aa87069aeaf34cda01e7b8d00f015c9c25ab06"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "macos"
 
     [[MPICH.download]]
-    sha256 = "24104641c826b975662959f733a31cb15013ad4ca475ba1c6ba4dfd67a27c126"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.x86_64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "782e7749ca22137cff411d44a364d64aaa567fc5336a2cd0b66eedef01e5716b"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "x86_64"
-git-tree-sha1 = "5d01062e0bb24ddc69e3bc74d421671c3328df53"
+git-tree-sha1 = "cd110a6d6db97df09a6aa630399acef72055d72e"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "e09d60c6d40b678c17f8fd6fe439e0ef75e1e5ee88c376902280505f23dd5d8c"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.x86_64-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "888d2666f93c24fb9c834cc33a9c50d7858ae2a19b2ed01fda593d38b89e2f06"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-linux-gnu-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "x86_64"
-git-tree-sha1 = "55e928b56e27297c3ae9dbaabd350cae12120885"
+git-tree-sha1 = "b659d7b5484cfb76c7f984b114465e4d3b763ef1"
 libc = "musl"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[MPICH.download]]
-    sha256 = "44f3890fff4a7c217ebb2dd2c8a8aafedc6371806ee17d431294044153b8aeb5"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.x86_64-linux-musl-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "f4a5afb540bb90f68cd067262644697b58664df2470d2378caf84014a7419512"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-linux-musl-libgfortran5-mpi+mpich.tar.gz"
 [[MPICH]]
 arch = "x86_64"
-git-tree-sha1 = "9b6db105f59c7f44cb1d8fdfcc3fcab518565024"
+git-tree-sha1 = "2b91dfbe4cdf4d64d12c894ea47b80befb7226f6"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "freebsd"
 
     [[MPICH.download]]
-    sha256 = "76bb72b120c7171245464e59ad0781c3290f4d8978c4fa342a29d2fa8ab6c0e6"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.3+0/MPICH.v5.0.3.x86_64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "d64a94b979461ae8ffdedc98f60fff8bf8bb0f22c23713ddb27ed6bc5cb6a251"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
